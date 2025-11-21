@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alice and Bob - Chessboard Problem</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Alice and Bob - Chessboard Problem</h1>
+    <div class="controls">
+        <label for="correct-coord">Guard's Correct Square (e.g., 3-2):</label>
+        <input type="text" id="correct-coord" value="3-2">
+        <button id="run-simulation">Run Simulation</button>
+    </div>
+    <div id="chessboard"></div>
+    <div class="output">
+        <p><strong>Guard points to:</strong> <span id="guard-output"></span></p>
+        <p><strong>Bob decodes the position as:</strong> <span id="bob-output"></span></p>
+        <p><strong>Verification:</strong> <span id="verification-output"></span></p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
